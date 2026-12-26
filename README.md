@@ -46,8 +46,8 @@ zhyTyMods/
 
 适合想要分类菜单、一次安装合集内全部子 mod 的玩家。
 
-1. 下载或打包整个 `zhyTyMods` 文件夹（zip 内第一层保持为 `zhyTyMods/`，且只包含 `scripts/`、`img/`、`mods/` 等运行必需内容）。
-2. 将整个 `zhyTyMods` 文件夹放到 `<Into The Breach>/mods/` 下，确保 `<Into The Breach>/mods/zhyTyMods/scripts/init.lua` 存在。
+1. 推荐从 GitHub 仓库的 **Releases** 页面下载自动打包好的 `zhyTyMods-*.zip`（解压后第一层就是 `zhyTyMods/`，只含游玩必需内容）；也可点仓库页 **Code → Download ZIP** 获取源码包。
+2. 解压后，将整个 `zhyTyMods` 文件夹放到 `<Into The Breach>/mods/` 下，确保 `<Into The Breach>/mods/zhyTyMods/scripts/init.lua` 存在（若下载的是 Code → Download ZIP，外层文件夹名可能是 `仓库名-main`，同样直接放进 `mods/` 即可，不要多套一层目录）。
 3. 启动游戏，进入主菜单 **Mod Content**：
    - 展开「zhyTy 的 Mod 合集」即可看到各分类分组。
    - 分类前的勾选框为三态框，可一键开启/关闭该分类下所有子 mod；也可以单独勾选某个子 mod，ModLoader 会自动启用它的上级分类和总包。
