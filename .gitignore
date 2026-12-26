@@ -1,0 +1,26 @@
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 备份 / 临时文件
+*.bak
+*.tmp
+*~
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+
+# AI / 本地工作区记录
+.workbuddy-ai/
+
+# 开发过程文件（设计稿、预览图、贴图生成/测试脚本等），不影响游玩
+/docs/
+/tools/
+__pycache__/
+*.pyc
+*.log
+
+# 代码未引用的旧版备用贴图（非运行必需）
+**/img/unused_eggpod/
